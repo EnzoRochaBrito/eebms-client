@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.c-letter {
+    font-family: "Zen Dots", sans-serif !important;
+    @apply text-blue-700;
+}
+
+.hover-zen-font:hover {
+    font-family: "Zen Dots", sans-serif !important;
+}
