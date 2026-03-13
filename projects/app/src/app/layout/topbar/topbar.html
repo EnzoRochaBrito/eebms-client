@@ -1,0 +1,18 @@
+<nav class="topbar flex justify-center items-center relative linear">
+    <div class="px-5 flex justify-evenly items-center gap-1.5 py-1 *:rounded-sm w-full max z-10">
+        <div class="">
+            <div class="h-12 max-w-50 cursor-pointer inline-block hover:opacity-80" routerLink="/">
+                <img class="object-contain h-full w-full" [src]="tenantLogo" alt="">
+            </div>
+        </div>
+        <div class="flex-1"></div>
+        <div class="sm:flex justify-evenly items-center hidden gap-6 *:cursor-pointer *:hover:text-blue-800 *:transition-colors truncate text-sm">
+            <p routerLink="/" routerLinkActive="text-blue-800 bg-yellow-100">Departamentos</p>
+            <p routerLink="/" routerLinkActive="text-blue-800 bg-green-100">Publicar despeza</p>
+            <p routerLink="/" routerLinkActive="text-blue-800 bg-yellow-100">Minhas despezas</p>
+            <div routerLink="/pricing" routerLinkActive="text-blue-800" class="h-10 flex items-center flex-shrink-0">
+                <img class="h-10 w-10 object-contain rounded-full" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ232A-0Cs2m7MkW2ANDPiiR9qk3qyTesXH8g&s" alt="">
+            </div>
+        </div>
+    </div>
+</nav>

@@ -1,0 +1,103 @@
+<standart-page>
+    @if (welcomeTextOpen) {
+        <div class="message p-2 bg-blue-100 flex flex row justify-between *:px-2 rounded">
+            <p>
+                Bom dia, Enzo, veja o que está acontecendo com as suas despezas!
+            </p>
+            <span class="cursor-pointer" (click)="welcomeTextOpen = false">
+                X
+            </span>
+        </div>
+    } 
+
+    <section class="quick-actions p-2">
+        <h1 class="text-md pb-1 font-medium">Ações rápidas</h1>
+        <div class="actions flex flex-row gap-2 px-2 overflow-x-auto overflow-y-hidden">
+            <h1 class="act-btn">Publicar despeza</h1>
+            <h1 class="act-btn">Departamentos</h1>
+            <h1 class="act-btn">Minhas despezas</h1>
+        </div>
+    </section>
+    <!-- <section class="pending-approvals p-2">
+        <h1 class="text-md pb-1 font-medium">Despezas pendentes</h1>
+        <div class="pending flex flex-row gap-2 px-2 overflow-x-auto overflow-y-hidden">
+            <h1 class="text-blue-700 text-sm">Publicar despeza</h1>
+            <h1 class="text-blue-700 text-sm">Departamentos</h1>
+            <h1 class="text-blue-700 text-sm">Minhas despezas</h1>
+        </div>
+    </section> -->
+
+    <!-- <section class="expense-chart p-2">
+        <h1 class="font-medium text-lg pb-2">Seus gastos</h1>
+    </section> -->
+
+    <!-- <section class="p-2 flex-1 bg-red-100 rounded">left</section> -->
+
+    <section class="recent-expenses flex-1 p-2">
+        <div class="pb-2 flex flex-row items-center gap-2">
+            <h1 class="font-medium text-md">Minhas Despezas Recentes</h1>
+            <p class="text-blue-700 text-sm cursor-pointer hover:brightness-150 transition-all">Visualizar todas</p>
+        </div>
+        <div class="wrapper overflow-x-auto w-full p-2 bg-slate-50 rounded">
+            <table class="w-full shadow-sm table-fixed min-w-120">
+                <thead class="*:font-normal text-md *:bg-slate-50 *:hover:brightness-95 *:p-1 *:border *:border-gray-300 text-gray-600">
+                    <th>Data</th>
+                    <th>Fornecedor</th>
+                    <th>Categoria</th>
+                    <th>Valor</th>
+                    <th>Status</th>
+                </thead>
+                <tbody class="text-center text-sm">
+                    <tr>
+                        <td>{{ currentDate | date:"short" }}</td>
+                        <td>Gen. Eric Vendor</td>
+                        <td>Accessories</td>
+                        <td>€12.00</td>
+                        <td [style.background-color]="expenseStatusColor[`pending`]">Pendente</td>
+                    </tr>
+                    <tr>
+                        <td>{{ currentDate | date:"short" }}</td>
+                        <td>Google LLC</td>
+                        <td>Cloud</td>
+                        <td>€55.00</td>
+                        <td [style.background-color]="expenseStatusColor[`accepted`]">Aceito</td>
+                    </tr>
+                    <tr>
+                        <td>{{ currentDate | date:"short" }}</td>
+                        <td>Shopee</td>
+                        <td>Other</td>
+                        <td>€99.00</td>
+                        <td [style.background-color]="expenseStatusColor[`denied`]">Recusado</td>
+                    </tr>
+                    <tr>
+                        <td>{{ currentDate | date:"short" }}</td>
+                        <td>Amazon</td>
+                        <td>Eletronic</td>
+                        <td>€20.00</td>
+                        <td [style.background-color]="expenseStatusColor[`reimbursed`]">Reembolsado</td>
+                    </tr>
+                    <tr>
+                        <td>{{ currentDate | date:"short" }}</td>
+                        <td>Ebay</td>
+                        <td>Clothe</td>
+                        <td>€00.01</td>
+                        <td [style.background-color]="expenseStatusColor[`pending`]">Pendente</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    
+    <!-- <section class="departments p-2">
+        <h1 class="font-medium text-lg pb-2">Departamentos</h1>
+        <div class="grid grid-cols-4 gap-2 ">
+            @for (department of departments; track $index) {
+                <department-card 
+                [departmentCardObject]="department"
+                ></department-card>
+            }
+        </div>
+    </section> -->
+
+</standart-page>
