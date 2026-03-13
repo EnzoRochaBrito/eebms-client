@@ -14,11 +14,11 @@ export const routes: Routes = [
         loadComponent: () => import("./page/marketing/solutions/solutions").then(m => m.Solutions)
     },
     {
-        path: "contact",
-        loadComponent: () => import("./page/marketing/contact/contact").then(m => m.Contact)
+        path: "pricing",
+        loadComponent: () => import("./page/marketing/pricing/pricing").then(m => m.Pricing)
     },
     {
         path: "create-enterprise",
-        loadComponent: () => import("./page/enterprise/create-enterprise/create-enterprise").then(m => m.CreateEnterprise)
-    }
+            loadComponent: () => import("./page/create-enterprise/create-enterprise").then(m => m.CreateEnterprise)
+        }
 ];
