@@ -50,9 +50,3 @@
         @apply text-gray-500 border border-gray-500;
     }
 }
-
-@layer utilities {
-    .modal {
-        @apply bg-white absolute -translate-1/2 top-1/2 start-1/2 z-30;
-    }
-}
