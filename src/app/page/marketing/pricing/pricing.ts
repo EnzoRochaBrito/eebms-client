@@ -2,11 +2,11 @@ import { Component } from '@angular/core';
 import { Topbar } from '../../../layout/topbar/topbar';
 
 @Component({
-  selector: 'app-contact',
+  selector: 'app-pricing',
   imports: [Topbar],
-  templateUrl: './contact.html',
-  styleUrl: './contact.css',
+  templateUrl: './pricing.html',
+  styleUrl: './pricing.css',
 })
-export class Contact {
+export class Pricing {
 
 }

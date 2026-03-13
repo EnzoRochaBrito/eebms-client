@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+.offer-card {
+    @apply p-2 shadow border border-gray-200 rounded-md w-70 sm:min-w-70 min-w-7/9 flex flex-col;
+}
+
+@layer base {
+    table {
+        @apply w-9/10 min-w-190 table-fixed overflow-x-auto mx-auto;
+    }
+
+    tr {
+        @apply py-2 hover:brightness-95;
+    }
+
+    th {
+        @apply py-2;
+    }
+
+    tbody tr td {
+        @apply py-2 bg-white hover:brightness-95 transition-all;
+    }
+}
