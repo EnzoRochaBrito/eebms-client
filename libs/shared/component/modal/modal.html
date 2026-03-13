@@ -1,0 +1,4 @@
+@if (isToggled()) {
+    <div class="modal-bg fixed top-0 start-0 w-full h-full opacity-5 bg-black z-20" (click)="modalService.close()"></div>
+    <ng-content/>
+}

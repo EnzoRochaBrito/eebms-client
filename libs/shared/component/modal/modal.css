@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer utilities {
+    .modal {
+        @apply bg-white absolute -translate-1/2 top-1/2 start-1/2 z-30;
+    }
+}
